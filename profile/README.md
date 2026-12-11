@@ -118,7 +118,7 @@ cargo check                  # el hito 1
 |---|---|
 | ✅ Compila | `cinitd`, `kernel.root`, `clauncher`, `sps`, `cosmic-core`, `cosmic-repo` (hito 1) y el sistema de construcción `cosmic-build` |
 | ✅ Descargable | El árbol completo con `repo`, incluido el kernel |
-| ✅ - más no la UI | Compilación cruzada a arm64 y riscv64, imagen única con instalador gráfico, demonios y UI |
+| ✅ - Más no la UI | Compilación cruzada a arm64 y riscv64, imagen única con instalador gráfico, demonios y UI |
 | ❗ Parcialmente usable - No provado en dispositivos reales | `fastboot` y `cad` (herramientas USB), `cosmic-flash` |
 | 🔭 Por llegar | Primer dispositivo (Motorola o Pixel), canales `quasar` y `pulsar` |
 
