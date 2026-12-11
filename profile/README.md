@@ -16,10 +16,8 @@
 
 > **Estado: experimental.** Todo el desarrollo está en la rama `eventhorizon`. Todavía no hay dispositivos soportados ni imágenes para instalar.
 
-Despliega las secciones para ver más. 👇
 
-<details open>
-<summary><b>🌌 ¿Qué es CosmicOS?</b></summary>
+<h2 align="center">🌌 ¿Qué es CosmicOS?</h2>
 
 &nbsp;
 
@@ -34,10 +32,8 @@ CosmicOS es una alternativa a Android e iOS pensada primero para el **móvil** y
 | **Tuyo de verdad** | Bootloader desbloqueable y relockable, sin eFUSE que impida bajar de versión |
 | **Código abierto** | Copyleft (GPL, AGPL) donde protege la apertura del sistema y licencias más permisivas en la configuración |
 
-</details>
 
-<details>
-<summary><b>🧱 Arquitectura</b></summary>
+<h2 align="center">🧱 Arquitectura</h2>
 
 &nbsp;
 
@@ -50,10 +46,8 @@ CosmicOS es una alternativa a Android e iOS pensada primero para el **móvil** y
 - **`clauncher`** aplica la política del manifiesto de cada app y hace `exec`.
 - Los **demonios** (`c<nombre>d`) son procesos pequeños y aislados: logging, notificaciones, permisos, energía, ajustes, actualizaciones, push y firewall.
 
-</details>
 
-<details>
-<summary><b>🛰️ Canales de publicación</b></summary>
+<h2 align="center">🛰️ Canales de publicación</h2>
 
 &nbsp;
 
@@ -71,10 +65,8 @@ La rama del manifest es el canal. Hoy todo vive en `eventhorizon`; cuando el sis
 | `nebula` | Estable |
 | `singularity` | LTS |
 
-</details>
 
-<details>
-<summary><b>📦 Repositorios</b></summary>
+<h2 align="center">📦 Repositorios</h2>
 
 &nbsp;
 
@@ -83,6 +75,7 @@ Cada carpeta del árbol es un repositorio.
 | Repositorio | Contenido | Lenguajes | Licencia |
 |---|---|---|---|
 | [**Core**](https://github.com/Open-Cosmic-Project/Core) | `cinitd`, `kernel.root`, `clauncher`, `cdevd`, `corchd` | Rust, Go | GPL-3.0 |
+| [**Toolchain**](https://github.com/Open-Cosmic-Project/Toolchain) | sysroots (arm64, risc-v64), scripts de pre compilacipón, ETC | C, Shell(Bash/Zsh) | GPL-3.0 |
 | [**Daemons**](https://github.com/Open-Cosmic-Project/Daemons) | Demonios del sistema | Rust | AGPL-3.0 |
 | [**UI**](https://github.com/Open-Cosmic-Project/UI) | PhanteonWM, CreationDE, teclado, pantalla de arranque | Rust, C++ | GPL-3.0 |
 | [**Pkg**](https://github.com/Open-Cosmic-Project/Pkg) | SPS, el gestor de paquetes | Rust | GPL-3.0 |
@@ -98,10 +91,8 @@ Cada carpeta del árbol es un repositorio.
 
 El kernel lleva GPL-2.0 (obligatoria) y el resto del repositorio `Kernel`, GPL-3.0. Los demonios van con AGPL-3.0, y las bibliotecas y el SDK con LGPL-2.1 para que las apps de terceros puedan usarlos. La configuración (`Cosmic-Workspace`, `Device`) es MIT y el manifiesto, BSD-3-Clause.
 
-</details>
 
-<details>
-<summary><b>⬇️ Descargar y compilar</b></summary>
+<h2 align="center">⬇️ Descargar y compilar</h2>
 
 &nbsp;
 
@@ -118,10 +109,8 @@ cargo check                  # el hito 1
 
 `desktop-dev` trae todos los crates de Rust. El kernel (≈1,6 GB) viene en el repo `Kernel`.
 
-</details>
 
-<details>
-<summary><b>🚧 Estado del proyecto</b></summary>
+<h2 align="center">🚧 Estado del proyecto</h2>
 
 &nbsp;
 
@@ -129,11 +118,10 @@ cargo check                  # el hito 1
 |---|---|
 | ✅ Compila | `cinitd`, `kernel.root`, `clauncher`, `sps`, `cosmic-core`, `cosmic-repo` (hito 1) y el sistema de construcción `cosmic-build` |
 | ✅ Descargable | El árbol completo con `repo`, incluido el kernel |
-| 🚧 En marcha | Compilación cruzada a arm64 y riscv64, imagen única con instalador gráfico, demonios y UI |
-| ⏳ Aplazado | `fastboot` y `cad` (herramientas USB), `cosmic-flash` |
+| ✅ - más no la UI | Compilación cruzada a arm64 y riscv64, imagen única con instalador gráfico, demonios y UI |
+| ❗ Parcialmente usable - No provado en dispositivos reales | `fastboot` y `cad` (herramientas USB), `cosmic-flash` |
 | 🔭 Por llegar | Primer dispositivo (Motorola o Pixel), canales `quasar` y `pulsar` |
 
-</details>
 
 <details>
 <summary><b>📡 Actividad reciente</b></summary>
@@ -147,8 +135,8 @@ Se actualiza sola cada semana con la API de GitHub.
 
 </details>
 
-<details>
-<summary><b>🤝 Participar</b></summary>
+
+<h2 align="center">🤝 Participar</h2>
 
 &nbsp;
 
@@ -160,6 +148,5 @@ El proyecto es muy joven. Lo más útil ahora mismo:
 
 Las reglas están en [CONTRIBUTING](https://github.com/Open-Cosmic-Project/.github/blob/HEAD/CONTRIBUTING.md). La documentación está en español; el inglés llegará más adelante.
 
-</details>
 
 <p align="center"><sub>CosmicOS · Open Cosmic Project</sub></p>
