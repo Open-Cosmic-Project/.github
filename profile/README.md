@@ -75,7 +75,7 @@ Cada carpeta del árbol es un repositorio.
 | Repositorio | Contenido | Lenguajes | Licencia |
 |---|---|---|---|
 | [**Core**](https://github.com/Open-Cosmic-Project/Core) | `cinitd`, `kernel.root`, `clauncher`, `cdevd`, `corchd` | Rust, Go | GPL-3.0 |
-| [**Toolchain**](https://github.com/Open-Cosmic-Project/Toolchain) | sysroots (arm64, risc-v64), scripts de pre compilacipón, ETC | C, Shell(Bash/Zsh) | GPL-3.0 |
+| [**ToolChain**](https://github.com/Open-Cosmic-Project/ToolChain) | sysroots (arm64, risc-v64), scripts de pre compilacipón, ETC | C, Shell(Bash/Zsh) | GPL-3.0 |
 | [**Daemons**](https://github.com/Open-Cosmic-Project/Daemons) | Demonios del sistema | Rust | AGPL-3.0 |
 | [**UI**](https://github.com/Open-Cosmic-Project/UI) | PhanteonWM, CreationDE, teclado, pantalla de arranque | Rust, C++ | GPL-3.0 |
 | [**Pkg**](https://github.com/Open-Cosmic-Project/Pkg) | SPS, el gestor de paquetes | Rust | GPL-3.0 |
