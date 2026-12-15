@@ -131,6 +131,24 @@ cargo check                  # el hito 1
 Se actualiza sola cada semana con la API de GitHub.
 
 <!-- REPOS:START -->
+| Repositorio | Descripción | Lenguaje principal | Último push |
+|---|---|---|---|
+| [Tools](https://github.com/Open-Cosmic-Project/Tools) | Herramientas que trae el ecosistema de ComsicOS | Shell | 2026-12-13 |
+| [Pkg](https://github.com/Open-Cosmic-Project/Pkg) | Repositorio del gestor de paquetes SPS (Secure-Package-System) | Rust | 2026-12-13 |
+| [Patches](https://github.com/Open-Cosmic-Project/Patches) | Componentes del SDK y Chromium/WebView de CosmicOS | Rust | 2026-12-13 |
+| [Cosmic-Workspace](https://github.com/Open-Cosmic-Project/Cosmic-Workspace) | Archivos que van en la raiz del proyecto | — | 2026-12-13 |
+| [UI](https://github.com/Open-Cosmic-Project/UI) | Componentes de la interfaz grafica de CosmicOS | Rust | 2026-12-13 |
+| [ToolChain](https://github.com/Open-Cosmic-Project/ToolChain) | herramientas de compilación para CosmicOS | C | 2026-12-11 |
+| [Device](https://github.com/Open-Cosmic-Project/Device) | Repositorio de firmwares para CosmicOS | — | 2026-12-10 |
+| [Docs](https://github.com/Open-Cosmic-Project/Docs) | Repositorio de documentación general de CosmicOS | — | 2026-12-10 |
+| [Cosmic-Discussions](https://github.com/Open-Cosmic-Project/Cosmic-Discussions) | — | 2026-12-08T23:55:40Z |  |
+| [Daemons](https://github.com/Open-Cosmic-Project/Daemons) | Repositorio de demonios (procesos y protocolos) generales de CosmicOS | Rust | 2026-12-08 |
+| [Core](https://github.com/Open-Cosmic-Project/Core) | repositorio los protocolos base de CosmicOS | C | 2026-12-08 |
+| [Libs](https://github.com/Open-Cosmic-Project/Libs) | Librerías internas de de CosmicOS | Rust | 2026-12-03 |
+| [Kernel](https://github.com/Open-Cosmic-Project/Kernel) | Repositorio del kernel linux personalizado que usa CosmciOS | C | 2026-12-03 |
+| [Sdk](https://github.com/Open-Cosmic-Project/Sdk) | Repositorio del SDK oficial de CosmicOS (todo modulo de Qt6 que sea de código abierto bajo GPL o LGPL) | Rust | 2026-11-30 |
+| [Cosmic-Manifest](https://github.com/Open-Cosmic-Project/Cosmic-Manifest) | Repositorio del default.xml para clonación completa del arbol de desarrollo con la herramienta repo | — | 2026-11-28 |
+| [Open-Cosmic-Project.github.io](https://github.com/Open-Cosmic-Project/Open-Cosmic-Project.github.io) | Web Page of OpenCosmicProject :D | TypeScript | 2026-11-11 |
 <!-- REPOS:END -->
 
 </details>
